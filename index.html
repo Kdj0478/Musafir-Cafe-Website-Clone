@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Musafir Cafe — A Stop for Every Traveler</title>
+<style>
+  :root{--bg:#fbf6ee;--card:#fff;--text:#2b1d14;--muted:#7a6656;--accent:#b5562b;--dark:#2b1d14;--line:#eadfce}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:Georgia,'Times New Roman',serif;background:var(--bg);color:var(--text);line-height:1.65}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+  nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+  .logo{font-weight:700;font-size:1.5rem;letter-spacing:.5px}
+  .logo span{color:var(--accent)}
+  nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;color:var(--muted)}
+  nav ul a:hover{color:var(--accent)}
+  .btn{display:inline-block;padding:12px 28px;border-radius:999px;font-weight:600;background:var(--accent);color:#fff;border:0;cursor:pointer;font-size:1rem;font-family:inherit}
+  .btn:hover{background:#9a4522}
+  .btn.ghost{background:transparent;border:1.5px solid var(--dark);color:var(--dark)}
+  .btn.ghost:hover{background:var(--dark);color:#fff}
+  .hero{text-align:center;padding:90px 20px 80px;border-radius:28px;color:#fff;background:linear-gradient(rgba(43,29,20,.62),rgba(43,29,20,.72)),radial-gradient(circle at 30% 20%,#c9803f,#5a3822 70%)}
+  .hero small{letter-spacing:4px;text-transform:uppercase;font-size:.8rem;opacity:.85}
+  .hero h1{font-size:clamp(2.4rem,7vw,4.4rem);line-height:1.1;margin:14px 0 18px}
+  .hero p{max-width:540px;margin:0 auto 32px;font-size:1.15rem;opacity:.92}
+  .hero .btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .hero .btn.ghost{border-color:#fff;color:#fff}
+  .hero .btn.ghost:hover{background:#fff;color:var(--dark)}
+  section{padding:68px 0 10px}
+  h2{font-size:2rem;margin:0 0 8px}
+  .sub{color:var(--muted);margin:0 0 34px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+  .card{background:var(--card);border-radius:18px;padding:26px;border:1px solid var(--line)}
+  .card .icon{font-size:2rem}
+  .card h3{margin:10px 0 6px}
+  .card p{margin:0;color:var(--muted)}
+  .menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:10px 48px}
+  .item{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px dashed var(--line)}
+  .item b{display:block}
+  .item span{color:var(--muted);font-size:.92rem}
+  .price{color:var(--accent);font-weight:700;white-space:nowrap}
+  .about{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:36px;align-items:center}
+  .about .pic{aspect-ratio:4/3;border-radius:22px;background:radial-gradient(circle at 70% 30%,#e2a463,#8b4a26);display:grid;place-items:center;font-size:4.5rem}
+  .hours{background:var(--dark);color:#fff;border-radius:24px;padding:44px 28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px;margin-top:68px}
+  .hours h3{margin:0 0 8px;color:#e9b27f}
+  .hours p{margin:0;opacity:.9}
+  .reserve{text-align:center;padding:68px 0 20px}
+  form{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+  input,select{padding:12px 18px;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:1rem;font-family:inherit;color:var(--text);min-width:min(200px,100%)}
+  #msg{margin-top:14px;color:var(--accent);min-height:1.4em}
+  footer{padding:40px 0;text-align:center;color:var(--muted);font-size:.9rem}
+  @media(max-width:640px){nav ul{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <div class="logo">Musafir <span>Cafe</span></div>
+    <ul><li><a href="#menu">Menu</a></li><li><a href="#about">Our Story</a></li><li><a href="#visit">Visit</a></li></ul>
+    <a class="btn" href="#reserve">Reserve</a>
+  </nav>
+
+  <header class="hero">
+    <small>Coffee · Food · Company</small>
+    <h1>A stop for every traveler</h1>
+    <p>Slow-brewed coffee, fresh bites and a warm corner to rest. Come as a stranger, leave as a regular.</p>
+    <div class="btns"><a class="btn" href="#menu">See the Menu</a><a class="btn ghost" href="#reserve">Reserve a Table</a></div>
+  </header>
+
+  <section>
+    <div class="grid">
+      <div class="card"><div class="icon">☕</div><h3>Fresh Brews</h3><p>Beans roasted in small batches and brewed to order.</p></div>
+      <div class="card"><div class="icon">🥐</div><h3>Baked Daily</h3><p>Pastries and snacks made fresh every morning.</p></div>
+      <div class="card"><div class="icon">📚</div><h3>Cozy Corners</h3><p>Soft seating, good music and free Wi-Fi to linger.</p></div>
+    </div>
+  </section>
+
+  <section id="menu">
+    <h2>Our Menu</h2>
+    <p class="sub">Sample items and prices — replace with your real menu.</p>
+    <div class="menu">
+      <div class="item"><div><b>Musafir Masala Chai</b><span>Spiced tea simmered with milk</span></div><div class="price">$3.5</div></div>
+      <div class="item"><div><b>Cappuccino</b><span>Double shot, silky foam</span></div><div class="price">$4.0</div></div>
+      <div class="item"><div><b>Cold Brew</b><span>Steeped 18 hours, over ice</span></div><div class="price">$4.5</div></div>
+      <div class="item"><div><b>Caramel Latte</b><span>House caramel, steamed milk</span></div><div class="price">$4.8</div></div>
+      <div class="item"><div><b>Butter Croissant</b><span>Flaky and golden</span></div><div class="price">$3.2</div></div>
+      <div class="item"><div><b>Paneer Tikka Sandwich</b><span>Grilled, with mint chutney</span></div><div class="price">$6.5</div></div>
+      <div class="item"><div><b>Chocolate Brownie</b><span>Warm, with a dusting of cocoa</span></div><div class="price">$3.8</div></div>
+      <div class="item"><div><b>Avocado Toast</b><span>Sourdough, chili flakes, lime</span></div><div class="price">$7.0</div></div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="about">
+      <div class="pic">☕</div>
+      <div>
+        <h2>Our Story</h2>
+        <p>"Musafir" means traveler. We started Musafir Cafe as a place for people on the move — and those who just like good company — to pause, refuel and swap stories.</p>
+        <p>Every cup is made with care, every table has a little room for conversation.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="hours" id="visit">
+    <div><h3>📍 Find Us</h3><p>123 Traveler's Lane<br>Your City, Country</p></div>
+    <div><h3>🕗 Hours</h3><p>Mon–Fri: 7am – 10pm<br>Sat–Sun: 8am – 11pm</p></div>
+    <div><h3>📞 Contact</h3><p>+00 000 000 0000<br>hello@musafircafe.example</p></div>
+  </div>
+
+  <section class="reserve" id="reserve">
+    <h2>Reserve a Table</h2>
+    <p class="sub" style="margin:0">Tell us when you're coming and we'll save you a seat.</p>
+    <form id="f">
+      <input type="text" required placeholder="Your name" aria-label="Name">
+      <input type="date" required aria-label="Date">
+      <select aria-label="Guests"><option>1 guest</option><option selected>2 guests</option><option>3 guests</option><option>4 guests</option><option>5+ guests</option></select>
+      <button class="btn" type="submit">Reserve</button>
+    </form>
+    <div id="msg"></div>
+  </section>
+
+  <footer>© 2026 Musafir Cafe. Made with ☕</footer>
+</div>
+<script>
+  document.getElementById('f').addEventListener('submit',function(e){
+    e.preventDefault();
+    document.getElementById('msg').textContent="Thank you! We've noted your request and will confirm shortly.";
+    this.reset();
+  });
+</script>
+</body>
+</html>
